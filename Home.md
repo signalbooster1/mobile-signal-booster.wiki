@@ -6,10 +6,10 @@ The strength of the mobile signal depends on cellular networks together with var
 
 **## A [mobile signal booster](https://signalboostermobile.co.uk/) system consists following,**
 
-•	### Signal Receiving Antenna
-•	### Cable
-•	### Signal Amplifier
-•	### Broadcast Antenna
+•	Signal Receiving Antenna
+•	Cable
+•	Signal Amplifier
+•	Broadcast Antenna
 
 The signal receiving antenna, also called a donor antenna, receives the signal from a nearby cellular network tower. Through the connected cable, it transmits to the booster, and after the signal amplification, it is passed to the rebroadcast antenna. Finally, the broadcast antenna passes the amplified signal strength to the mobile phone. This is how a mobile phone signal booster system works. It is simple to install and use in any premises irrespective of residential or commercial. While installing, one thing to keep in mind the donor antenna should be in the outside area, like at roof-top or outside the window, etc.
 
