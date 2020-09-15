@@ -1,1 +1,1 @@
-[signal booster uk](https://signalboostermobile.co.uk/)
+[signal booster](https://signalboostermobile.co.uk/)
